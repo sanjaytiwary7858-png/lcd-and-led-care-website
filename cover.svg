@@ -1,1 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 980" role="img" aria-labelledby="t d"><title id="t">Lcd and Led Care book cover</title><desc id="d">LCD and LED TV repairing master guide by Sanjay Tiwary</desc><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061a3a"/><stop offset=".55" stop-color="#12618a"/><stop offset="1" stop-color="#07162f"/></linearGradient><linearGradient id="gold" x2="1"><stop stop-color="#ffe77b"/><stop offset="1" stop-color="#ffae22"/></linearGradient></defs><rect width="700" height="980" rx="28" fill="url(#bg)"/><path d="M0 0h700v145H0z" fill="#061329" opacity=".7"/><text x="350" y="85" fill="#fff" font-family="Arial,sans-serif" font-size="49" font-weight="800" text-anchor="middle">Lcd and Led Care</text><text x="350" y="170" fill="url(#gold)" font-family="Arial,sans-serif" font-size="34" font-weight="800" text-anchor="middle">LCD &amp; LED TV REPAIRING</text><text x="350" y="220" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Complete Repairing +</text><text x="350" y="260" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="700" text-anchor="middle">Fault Finding Master Guide</text><rect x="85" y="315" width="530" height="310" rx="24" fill="#102d50" stroke="#8ddcff" stroke-width="5"/><rect x="135" y="350" width="430" height="220" rx="12" fill="#050d1b" stroke="#e6f4ff" stroke-width="8"/><rect x="153" y="368" width="394" height="184" rx="5" fill="#0b3760"/><path d="M170 500l70-75 60 35 70-75 65 58 85-65" fill="none" stroke="#51d6ff" stroke-width="8"/><circle cx="265" cy="455" r="12" fill="#ffca39"/><circle cx="430" cy="450" r="12" fill="#ffca39"/><path d="M350 570v38m-75 0h150" stroke="#d8e8f6" stroke-width="12" stroke-linecap="round"/><g transform="translate(150 590)" fill="#ffca39"><rect x="0" y="0" width="110" height="18" rx="5"/><rect x="130" y="0" width="110" height="18" rx="5"/><rect x="260" y="0" width="110" height="18" rx="5"/></g><text x="350" y="690" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle">BEGINNER TO EXPERT</text><text x="350" y="735" fill="#ffe17a" font-family="Arial,sans-serif" font-size="22" text-anchor="middle">Practical Guide · Fault Finding · Board Repair</text><g fill="#fff" font-family="Arial,sans-serif" font-size="20"><text x="115" y="795">• SMPS &amp; LED Driver</text><text x="390" y="795">• T-Con &amp; Panel</text><text x="115" y="830">• Main Board Repair</text><text x="390" y="830">• Backlight Solutions</text><text x="350" y="900" font-size="30" font-weight="800" text-anchor="middle">Sanjay Tiwary</text><text x="350" y="938" fill="#ffe17a" font-size="20" text-anchor="middle">Lcd and Led Care</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+<title id="title">Lcd and Led Care — LCD and LED TV Repairing Master Guide</title>
+<desc id="desc">Three-dimensional blue book cover for the Hindi LCD, LED and Smart TV repair guide by Sanjay Tiwary.</desc>
+<defs>
+ <linearGradient id="front" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0756c8"/><stop offset=".55" stop-color="#092c76"/><stop offset="1" stop-color="#041b48"/></linearGradient>
+ <linearGradient id="spine" x1="0" x2="1"><stop stop-color="#04113b"/><stop offset=".55" stop-color="#123c9a"/><stop offset="1" stop-color="#06143c"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#fff18a"/><stop offset="1" stop-color="#ffb900"/></linearGradient>
+ <linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff453c"/><stop offset="1" stop-color="#b90020"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<ellipse cx="475" cy="1120" rx="390" ry="35" fill="#00102b" opacity=".28" filter="url(#shadow)"/>
+<!-- thick book and spine -->
+<path d="M95 58 L190 18 L842 48 L842 1118 L190 1164 L95 1112 Z" fill="#03143d"/>
+<path d="M95 58 L190 18 L190 1164 L95 1112 Z" fill="url(#spine)" stroke="#5aa9ff" stroke-width="5"/>
+<path d="M190 18 L842 48 L842 1118 L190 1164 Z" fill="url(#front)" stroke="#8bcaff" stroke-width="5"/>
+<path d="M181 24 L197 22 L197 1159 L181 1160 Z" fill="#8cd8ff" opacity=".55"/>
+<text x="145" y="575" fill="#ffe34d" font-family="Arial,sans-serif" font-size="37" font-weight="800" text-anchor="middle" transform="rotate(-90 145 575)">Lcd and Led Care</text>
+<text x="145" y="1000" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle" transform="rotate(-90 145 1000)">LCD &amp; LED TV REPAIRING</text>
+<!-- header -->
+<rect x="208" y="42" width="620" height="150" rx="22" fill="#061b4b" opacity=".78"/>
+<rect x="230" y="65" width="155" height="94" rx="10" fill="#071329" stroke="#eaf7ff" stroke-width="5"/>
+<rect x="240" y="75" width="135" height="72" rx="5" fill="#0c7cc5"/>
+<path d="M250 130 L282 96 L310 120 L340 88 L365 115" fill="none" stroke="#c8f6ff" stroke-width="7"/>
+<text x="605" y="112" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="800" text-anchor="middle">Lcd and <tspan fill="#ffdf35">Led Care</tspan></text>
+<text x="610" y="158" fill="#e7f5ff" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">LEARN • REPAIR • GROW</text>
+<path d="M205 205 Q510 230 840 190 L840 220 Q520 260 205 235Z" fill="url(#gold)"/>
+<!-- title -->
+<rect x="220" y="260" width="600" height="145" rx="24" fill="url(#red)" stroke="#fff" stroke-width="4"/>
+<text x="520" y="322" fill="#fff" font-family="Arial,sans-serif" font-size="66" font-weight="900" text-anchor="middle">LCD &amp; LED TV</text>
+<text x="520" y="388" fill="#ffea31" font-family="Arial,sans-serif" font-size="67" font-weight="900" text-anchor="middle">REPAIRING</text>
+<rect x="235" y="420" width="570" height="100" rx="18" fill="url(#gold)"/>
+<text x="520" y="462" fill="#09245b" font-family="Arial,sans-serif" font-size="33" font-weight="900" text-anchor="middle">Complete Repairing +</text>
+<text x="520" y="500" fill="#09245b" font-family="Arial,sans-serif" font-size="31" font-weight="900" text-anchor="middle">Fault Finding Master Guide</text>
+<rect x="235" y="535" width="570" height="82" rx="15" fill="url(#red)"/>
+<text x="520" y="570" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="800" text-anchor="middle">LCD, LED और Smart TV</text>
+<text x="520" y="603" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">की रिपेयरिंग का सम्पूर्ण गाइड</text>
+<!-- topic list -->
+<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">
+ <g fill="#29d56b"><circle cx="778" cy="275" r="15"/><circle cx="778" cy="320" r="15"/><circle cx="778" cy="365" r="15"/><circle cx="778" cy="410" r="15"/><circle cx="778" cy="455" r="15"/></g>
+ <g fill="#06336b" font-size="20" text-anchor="middle"><text x="778" y="282">✓</text><text x="778" y="327">✓</text><text x="778" y="372">✓</text><text x="778" y="417">✓</text><text x="778" y="462">✓</text></g>
+ <text x="748" y="282" text-anchor="end">Fault Finding</text><text x="748" y="327" text-anchor="end">Circuit Diagram</text><text x="748" y="372" text-anchor="end">Board ID</text><text x="748" y="417" text-anchor="end">Repair Methods</text><text x="748" y="462" text-anchor="end">Troubleshooting</text>
+</g>
+<!-- technician workbench -->
+<rect x="230" y="650" width="370" height="250" rx="18" fill="#0a1b37" stroke="#9be4ff" stroke-width="5"/>
+<rect x="248" y="668" width="334" height="180" rx="10" fill="#0d6cae"/>
+<path d="M260 812 L320 724 L370 770 L430 700 L500 760 L570 710" fill="none" stroke="#d4f7ff" stroke-width="10"/>
+<path d="M270 850 H560" stroke="#f2fbff" stroke-width="10"/>
+<text x="415" y="883" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">LCD / LED SMART TV</text>
+<!-- stylized technician -->
+<circle cx="674" cy="690" r="58" fill="#d99a6c"/>
+<path d="M617 680 Q620 612 680 620 Q735 624 733 682 Q690 648 617 680" fill="#17243a"/>
+<path d="M595 760 Q670 720 752 770 L790 905 L555 905Z" fill="#0876c8" stroke="#d4edff" stroke-width="5"/>
+<text x="675" y="830" fill="#fff" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">Lcd and</text><text x="675" y="855" fill="#fff" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle">Led Care</text>
+<!-- board -->
+<rect x="260" y="910" width="520" height="72" rx="12" fill="#16844b" stroke="#b7ffcf" stroke-width="5"/>
+<g fill="#082c1d"><rect x="290" y="928" width="65" height="38" rx="5"/><rect x="395" y="922" width="48" height="45" rx="4"/><rect x="490" y="928" width="72" height="38" rx="5"/><rect x="630" y="922" width="55" height="45" rx="4"/></g>
+<g stroke="#b5f7c8" stroke-width="3" fill="none"><path d="M355 946 H395 M443 945 H490 M562 946 H630 M320 928 V918 H370 M520 966 V976 H590"/></g>
+<!-- badge and footer cards -->
+<rect x="620" y="535" width="180" height="92" rx="16" fill="#ffda36" stroke="#fff" stroke-width="4"/>
+<text x="710" y="570" fill="#10245a" font-family="Arial,sans-serif" font-size="22" font-weight="900" text-anchor="middle">BEGINNER</text><text x="710" y="600" fill="#10245a" font-family="Arial,sans-serif" font-size="22" font-weight="900" text-anchor="middle">TO EXPERT</text>
+<g font-family="Arial,sans-serif" font-size="20" font-weight="800" text-anchor="middle">
+ <rect x="225" y="1000" width="180" height="78" rx="15" fill="#0756b5" stroke="#dff7ff" stroke-width="4"/><text x="315" y="1047" fill="#fff">Practical Solutions</text>
+ <rect x="420" y="1000" width="180" height="78" rx="15" fill="#087b50" stroke="#dff7ff" stroke-width="4"/><text x="510" y="1047" fill="#fff">Electrical Safety</text>
+ <rect x="615" y="1000" width="190" height="78" rx="15" fill="#5424a4" stroke="#dff7ff" stroke-width="4"/><text x="710" y="1047" fill="#fff">Step-by-Step Guide</text>
+</g>
+<!-- modest author footer -->
+<path d="M205 1090 Q500 1110 840 1080 L840 1150 L205 1158Z" fill="url(#gold)"/>
+<text x="520" y="1130" fill="#08265c" font-family="Arial,sans-serif" font-size="25" font-weight="800" text-anchor="middle">Sanjay Tiwary  |  Lcd and LED Care</text>
+</svg>
