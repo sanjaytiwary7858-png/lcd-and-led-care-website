@@ -1,0 +1,17 @@
+name = "lcd-led-care-delivery"
+main = "src/index.js"
+compatibility_date = "2026-12-21"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lcd-led-care-orders"
+database_id = "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "BOOKS"
+bucket_name = "lcd-led-care-private-books"
+
+[vars]
+BOOK_OBJECT_KEY = "ebook.pdf"
+DOWNLOAD_ORIGIN = "https://REPLACE-WITH-WORKER-DOMAIN"
+EMAIL_FROM = "Lcd and Led Care <sales@REPLACE-WITH-VERIFIED-DOMAIN>"
