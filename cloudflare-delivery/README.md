@@ -23,7 +23,7 @@ This is a **deployment scaffold**, not a live payment system yet. The public web
 2. D1 database named `lcd-led-care-orders`; apply `schema.sql`.
 3. Private R2 bucket named `lcd-led-care-private-books`; upload the final PDF as `ebook.pdf`.
 4. Bind D1 as `DB`, R2 as `BOOKS`.
-5. Add Worker secrets `RAZORPAY_WEBHOOK_SECRET`, `RESEND_API_KEY`.
+5. Add Worker secrets `RAZORPAY_WEBHOOK_SECRET`, `DOWNLOAD_TOKEN_SECRET` (a long random value), and `RESEND_API_KEY`.
 6. Add variables `BOOK_OBJECT_KEY=ebook.pdf`, `DOWNLOAD_ORIGIN=https://YOUR-WORKER-DOMAIN`, and `EMAIL_FROM=Your verified sender <sales@YOUR-DOMAIN>`.
 7. Add Razorpay webhook URL `https://YOUR-WORKER-DOMAIN/razorpay/webhook` and subscribe to `payment_link.paid`.
 
