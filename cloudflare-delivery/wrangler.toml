@@ -1,0 +1,7 @@
+name = "lcd-led-care-delivery"
+main = "src/index.js"
+compatibility_date = "2026-12-23"
+
+[vars]
+PRICE_PAISE = "49900"
+BOOK_OBJECT_KEY = "ebook.pdf"
