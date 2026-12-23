@@ -1,35 +1,36 @@
-# Lcd and Led Care — Cloudflare delivery setup
+# Lcd and Led Care — Cloudflare eBook delivery
 
-This is a **deployment scaffold**, not a live payment system yet. The public website is unchanged. This branch is separate from `main`.
+This branch contains the Worker source and D1 schema for payment-verified eBook delivery. It is not live until Cloudflare resources, secrets, and the Razorpay webhook are configured and tested.
 
-## What it is designed to do
-- Accept only Razorpay `payment_link.paid` webhooks.
-- Verify `X-Razorpay-Signature` using the webhook secret and raw request body.
-- Record each payment-link order once in D1.
-- Keep the PDF in a private R2 bucket.
-- Email a seven-day download link through Resend.
-- Serve the PDF only after checking the token against D1.
+## Worker
+- Worker name: `lcd-led-care-delivery`
+- Project root: `cloudflare-delivery`
+- Entry point: `src/index.js`
+- Routes: `POST /razorpay/webhook`, `GET /download`
+- Razorpay event: `payment_link.paid`
+- Expected price: INR 499 (49900 paise)
 
-## Important status / limitations
-- No secrets, customer records, or PDF are stored in this repository.
-- No Worker has been deployed and no Razorpay webhook has been configured.
-- Email delivery needs a verified sending domain and Resend API key.
-- WhatsApp auto-delivery is deliberately **not enabled yet**. We must add an explicit WhatsApp opt-in and an approved Meta template before sending promotional/utility messages.
-- The current Razorpay checkout must be tested to confirm that its paid webhook payload includes the customer email. The Worker fails closed if email is missing.
-- This first version uses a seven-day token and should be security-reviewed and tested with Razorpay test events before live payments.
+## Required Cloudflare resources
+1. Create D1 database `lcd-led-care-orders` and execute `schema.sql`.
+2. Create a private R2 bucket `lcd-led-care-private-books`; upload the final PDF as `ebook.pdf`.
+3. Bind D1 as `DB` and R2 as `BOOKS` in Worker settings.
+4. Add Worker secrets:
+   - `RAZORPAY_WEBHOOK_SECRET`
+   - `DOWNLOAD_TOKEN_SECRET` (long random secret)
+   - `RESEND_API_KEY`
+5. Add Worker variables:
+   - `DOWNLOAD_ORIGIN` = the deployed Worker origin (https://...workers.dev)
+   - `EMAIL_FROM` = sender address verified in Resend
+   - `PRICE_PAISE` = `49900` (already in wrangler.toml)
+   - `BOOK_OBJECT_KEY` = `ebook.pdf` (already in wrangler.toml)
+6. In Razorpay Dashboard configure webhook URL:
+   `https://YOUR-WORKER-DOMAIN/razorpay/webhook`
+   Subscribe to `payment_link.paid` and use the same webhook secret in Cloudflare.
 
-## Cloudflare resources to create
-1. Worker named `lcd-led-care-delivery`.
-2. D1 database named `lcd-led-care-orders`; apply `schema.sql`.
-3. Private R2 bucket named `lcd-led-care-private-books`; upload the final PDF as `ebook.pdf`.
-4. Bind D1 as `DB`, R2 as `BOOKS`.
-5. Add Worker secrets `RAZORPAY_WEBHOOK_SECRET`, `DOWNLOAD_TOKEN_SECRET` (a long random value), and `RESEND_API_KEY`.
-6. Add variables `BOOK_OBJECT_KEY=ebook.pdf`, `DOWNLOAD_ORIGIN=https://YOUR-WORKER-DOMAIN`, and `EMAIL_FROM=Your verified sender <sales@YOUR-DOMAIN>`.
-7. Add Razorpay webhook URL `https://YOUR-WORKER-DOMAIN/razorpay/webhook` and subscribe to `payment_link.paid`.
-
-Do not put secrets in GitHub, website HTML, chat, or screenshots.
-
-## Files
-- `src/index.js`: Worker implementation.
-- `schema.sql`: D1 schema.
-- `wrangler.toml.example`: binding/config example.
+## Important
+- Never put API keys, webhook secrets, customer data, or the PDF in GitHub or chat.
+- The Worker verifies the raw request body using `X-Razorpay-Signature`.
+- It checks the payment-link amount and currency, uses D1 to prevent repeat delivery, and issues a seven-day download token.
+- The Razorpay Payment Link checkout must collect the customer's email. If the webhook payload has no email, delivery fails safely rather than sending the book to an unknown address.
+- Run test-mode webhook tests before switching to live payments.
+- WhatsApp auto-delivery is not configured.
